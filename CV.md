@@ -5,7 +5,12 @@ Belo Horizonte - MG
 ## Objetivo
 - Atuar como desenvolvedor back-end
 
-## Experiencia Proficional
+## Formação
+**Ciência da Computação**
+Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
+Previsão de conclusão: Jul/2028
+
+## Experiência Profissional
 **CLAM**
 Ramo: Licenciamento Ambiental
 Ago/2023 - Ago/2025
@@ -13,11 +18,6 @@ Estagiário em Desenvolvimento de Software
 - Desenvolvimento de automações para processos internos utilizando R e VBA (Excel)
 - Integração com bancos de dados relacionais (SQL) para extração e processamento de dados
 - Automatização de envio de e-mails a partir de dados estruturados
-
-## Formação
-**Ciência da Computação**
-Pontifícia Universidade Católica de Minas Gerais (PUC Minas)
-Previsão de conclusão: Jul/2028
 
 ## Habilidades
 - Linguagens: C, C++, Java, JavaScript, R, SQL, VBA
